@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sebas-technologies</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white">
+    <header class="container mx-auto px-4 py-6 flex justify-between items-center">
+        <h1 class="text-2xl font-bold">Sebas-technologies</h1>
+        <nav class="hidden md:flex">
+            <a href="index.html" class="text-lg hover:text-gray-400 mx-2">Home</a>
+            <a href="about.html" class="text-lg hover:text-gray-400 mx-2">About</a>
+            <a href="contact.html" class="text-lg hover:text-gray-400 mx-2">Contact</a>
+            <a href="download.html" class="text-lg hover:text-gray-400 mx-2">Download</a>
+        </nav>
+        <button id="mobile-menu-button" class="md:hidden flex items-center">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+    </header>
+    <div id="mobile-menu" class="hidden md:hidden">
+        <a href="index.html" class="block py-2 px-4 text-sm hover:bg-gray-700">Home</a>
+        <a href="about.html" class="block py-2 px-4 text-sm hover:bg-gray-700">About</a>
+        <a href="contact.html" class="block py-2 px-4 text-sm hover:bg-gray-700">Contact</a>
+        <a href="download.html" class="block py-2 px-4 text-sm hover:bg-gray-700">Download</a>
+    </div>
+    <main class="container mx-auto px-4 py-16">
+        <div class="flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 text-center md:text-left">
+                <h2 class="text-5xl font-bold leading-tight">Your Personal Voice-to-Text Diary</h2>
+                <p class="text-xl mt-4 mb-8 text-gray-400">Capture your thoughts, reminders, and brilliant ideas effortlessly. Just speak, and we'll handle the rest.</p>
+                <a href="#" class="bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700 text-white font-bold py-3 px-6 rounded-lg">Get Started</a>
+            </div>
+            <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center">
+                <div class="relative w-full max-w-sm">
+                    <div class="absolute inset-0 bg-white/10 backdrop-blur-md rounded-3xl border border-gray-700"></div>
+                    <div class="relative p-4">
+                         <img src="https://via.placeholder.com/300x600" alt="App Screenshot" class="rounded-2xl">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Value Proposition Section -->
+        <section class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-12">Why Sebas-technologies?</h2>
+            <div class="grid md:grid-cols-3 gap-12 text-center">
+                <div class="p-8 border border-gray-800 rounded-2xl bg-gray-900/50">
+                    <h3 class="text-2xl font-bold mb-4">Seamless Transcription</h3>
+                    <p class="text-gray-400">Our state-of-the-art AI accurately transcribes your voice notes into text, saving you time and effort.</p>
+                </div>
+                <div class="p-8 border border-gray-800 rounded-2xl bg-gray-900/50">
+                    <h3 class="text-2xl font-bold mb-4">Smart Reminders</h3>
+                    <p class="text-gray-400">Set reminders by simply speaking. Never miss an important appointment or task again.</p>
+                </div>
+                <div class="p-8 border border-gray-800 rounded-2xl bg-gray-900/50">
+                    <h3 class="text-2xl font-bold mb-4">Secure & Private</h3>
+                    <p class="text-gray-400">Your data is encrypted and stored securely. Your privacy is our top priority.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-16">Everything you need, and more.</h2>
+
+            <!-- Feature 1: Intelligent Categorization -->
+            <div class="flex flex-col md:flex-row items-center mb-20">
+                <div class="md:w-1/2 p-6">
+                    <h3 class="text-3xl font-bold mb-4">Intelligent Categorization</h3>
+                    <p class="text-gray-400 text-lg">Our app automatically sorts your notes, ideas, and reminders into intuitive categories. Business meeting? Personal journal? Shopping list? We've got it covered, so you can find what you need in a flash.</p>
+                </div>
+                <div class="md:w-1/2 p-6 flex justify-center">
+                    <img src="https://via.placeholder.com/500x300/1a1a1a/ffffff?text=Feature+Visual" alt="Intelligent Categorization" class="rounded-2xl shadow-lg">
+                </div>
+            </div>
+
+            <!-- Feature 2: Cross-Platform Sync -->
+            <div class="flex flex-col md:flex-row-reverse items-center mb-20">
+                <div class="md:w-1/2 p-6">
+                    <h3 class="text-3xl font-bold mb-4">Cross-Platform Sync</h3>
+                    <p class="text-gray-400 text-lg">Capture a thought on your phone during your commute and find it waiting on your desktop when you get to the office. Your data is seamlessly synced across all your devices, in real-time.</p>
+                </div>
+                <div class="md:w-1/2 p-6 flex justify-center">
+                    <img src="https://via.placeholder.com/500x300/1a1a1a/ffffff?text=Feature+Visual" alt="Cross-Platform Sync" class="rounded-2xl shadow-lg">
+                </div>
+            </div>
+
+            <!-- Feature 3: Advanced Search -->
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 p-6">
+                    <h3 class="text-3xl font-bold mb-4">Advanced Search</h3>
+                    <p class="text-gray-400 text-lg">Can't remember that brilliant idea from last week? Our powerful search function lets you find any entry in seconds. Search by keyword, date, or even category to instantly locate your notes.</p>
+                </div>
+                <div class="md:w-1/2 p-6 flex justify-center">
+                    <img src="https://via.placeholder.com/500x300/1a1a1a/ffffff?text=Feature+Visual" alt="Advanced Search" class="rounded-2xl shadow-lg">
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="py-20 bg-gray-900/50">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-4xl font-bold mb-16">Effortless, from thought to text.</h2>
+                <div class="grid md:grid-cols-3 gap-12">
+                    <!-- Step 1 -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-24 h-24 mb-6 flex items-center justify-center bg-purple-600/20 rounded-full border-2 border-purple-600">
+                           <span class="text-4xl">1</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Speak Freely</h3>
+                        <p class="text-gray-400">Simply open the app and start talking. There's no need to press a record button. Our app is always ready to listen.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="flex flex-col items-center">
+                         <div class="w-24 h-24 mb-6 flex items-center justify-center bg-purple-600/20 rounded-full border-2 border-purple-600">
+                           <span class="text-4xl">2</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">See the Magic</h3>
+                        <p class="text-gray-400">Watch as your words are transcribed into text in real-time. Our AI is fast, accurate, and learns your speech patterns.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="flex flex-col items-center">
+                         <div class="w-24 h-24 mb-6 flex items-center justify-center bg-purple-600/20 rounded-full border-2 border-purple-600">
+                           <span class="text-4xl">3</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Organize & Act</h3>
+                        <p class="text-gray-400">Your transcribed note is automatically saved, categorized, and ready for you to search, edit, or set a reminder.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="py-20">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-4xl font-bold mb-16">Loved by professionals worldwide.</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="p-8 border border-gray-800 rounded-2xl bg-gray-900/50">
+                        <p class="text-gray-400 mb-6">"This app has transformed my workflow. I can capture ideas on the go without breaking my stride. An absolute game-changer."</p>
+                        <h4 class="font-bold text-lg">- Alex Johnson, Project Manager</h4>
+                    </div>
+                    <div class="p-8 border border-gray-800 rounded-2xl bg-gray-900/50">
+                        <p class="text-gray-400 mb-6">"As a writer, my best ideas come at the worst times. Now, I just speak them into existence and they're waiting for me, perfectly transcribed."</p>
+                        <h4 class="font-bold text-lg">- Sarah Chen, Author</h4>
+                    </div>
+                    <div class="p-8 border border-gray-800 rounded-2xl bg-gray-900/50">
+                        <p class="text-gray-400 mb-6">"The accuracy of the transcription is mind-blowing. It's saved me countless hours of typing up my meeting notes."</p>
+                        <h4 class="font-bold text-lg">- David Lee, CEO</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Join Our Mission Section -->
+        <section class="py-20 text-center">
+             <div class="max-w-3xl mx-auto p-12 bg-gradient-to-r from-purple-600/20 to-indigo-600/20 rounded-3xl border border-gray-700">
+                <h2 class="text-4xl font-bold">Join Our Mission</h2>
+                <p class="text-xl mt-4 mb-8 text-gray-400">We are seeking strategic partners to accelerate our growth and redefine personal productivity. If you are interested in our vision, we would love to talk.</p>
+                <a href="contact.html" class="bg-white text-black font-bold py-3 px-6 rounded-lg hover:bg-gray-200">Become a Partner</a>
+            </div>
+        </section>
+    </main>
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        });
+
+        const sections = document.querySelectorAll('section');
+        sections.forEach((section) => {
+            section.classList.add('fade-in-element');
+            observer.observe(section);
+        });
+    </script>
+    <style>
+        .fade-in-element {
+            opacity: 0;
+            transition: opacity 0.8s ease-in-out;
+        }
+        .fade-in {
+            opacity: 1;
+        }
+    </style>
+</body>
+</html>
